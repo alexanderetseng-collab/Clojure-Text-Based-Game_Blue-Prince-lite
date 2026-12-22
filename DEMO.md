@@ -47,7 +47,7 @@ keys already placed in the stand and anything stored in the **Coat Check** carry
 | `open silver box`, `guess 4721`, `lift` | Parlor puzzle, Grue Pen safe, Weight Room. |
 | `steps`, `sleep`, `help`, `quit` | Steps left, end the day, command list, exit. |
 
-## A suggested 5-minute run
+## Basic Day Example
 
 Rooms are random, so exact rooms will differ, but this order shows each feature:
 
@@ -59,7 +59,7 @@ Rooms are random, so exact rooms will differ, but this order shows each feature:
 5. If you draft a **Nook**, `take egg` and `interact` to find a key.
 6. Type `sleep` to end the day and see the reset (Day 2 starts back in the Foyer).
 
-## Seeing the ending without the luck
+## Ending (No RNG)
 
 Reaching the crown by hand takes several days of random drafts. To jump to the ending, start a REPL
 from the project folder with `clojure -M -r` and paste:
@@ -80,7 +80,7 @@ from the project folder with `clojure -M -r` and paste:
 The test file (`test/adventure/core_test.clj`) also walks through the stand, White Hall, Throne
 Room and win.
 
-## Where the assignment requirements are
+## Assignment requirements
 
 | Requirement | Where |
 |---|---|

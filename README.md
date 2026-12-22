@@ -7,7 +7,7 @@ crown in the Throne Room, all within 40 steps a day. When the day ends, the mans
 
 Made for CS 296 (Clojure).
 
-- **[DEMO.md](DEMO.md)**: how to play, every command, a suggested 5-minute run, and a shortcut to the ending.
+- **[DEMO.md](DEMO.md)**: how to play, every command, a basic day example, and a way to reach the ending without RNG.
 - **[DESIGN.md](DESIGN.md)**: the full design (every room, the economy, and the day-reset rules).
 
 ## Requirements
