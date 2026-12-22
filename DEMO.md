@@ -5,7 +5,7 @@ each time you open an unexplored door, you **draft** one of three rooms to place
 
 ## Running it
 
-From the `adventure/` folder:
+From the project folder (the one containing `deps.edn`):
 
 ```
 clojure -M:run      # play the game
@@ -62,7 +62,7 @@ Rooms are random, so exact rooms will differ, but this order shows each feature:
 ## Seeing the ending without the luck
 
 Reaching the crown by hand takes several days of random drafts. To jump to the ending, start a REPL
-from the `adventure/` folder with `clojure -M -r` and paste:
+from the project folder with `clojure -M -r` and paste:
 
 ```clojure
 (require 'adventure.core)

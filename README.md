@@ -1,20 +1,28 @@
-# adventure
+# Blue Prince-lite
 
-Starter project for the text adventure. See `adventure.md` for the requirements.
+A text adventure in Clojure, inspired by *Blue Prince*. You explore a mansion that builds itself
+as you go: each time you open an unexplored door, you **draft** one of three random rooms to place
+there. Find 3 keys, unlock the stand in the Antechamber, pass the White Hall, and claim the blue
+crown in the Throne Room, all within 40 steps a day. When the day ends, the mansion resets.
 
-The code in `src/adventure/core.clj` already runs: you can walk between two rooms
-and quit. Replace the world with your own and add the verbs you need.
+Made for CS 296 (Clojure).
 
-**Demo instructions (commands, goal, a suggested run, and a shortcut to the ending): see [`DEMO.md`](DEMO.md).**
+- **[DEMO.md](DEMO.md)**: how to play, every command, a suggested 5-minute run, and a shortcut to the ending.
+- **[DESIGN.md](DESIGN.md)**: the full design (every room, the economy, and the day-reset rules).
 
-## Running it
+## Requirements
+
+The [Clojure CLI](https://clojure.org/guides/install_clojure) (`clojure`) and Java.
+
+## Playing
+
+From this folder (the one containing `deps.edn`):
 
 ```
 clojure -M:run
 ```
 
-This calls `-main` in `adventure.core`. This is the command used for your demo,
-so make sure it works.
+Type `help` in the game for the commands, and `quit` to exit.
 
 ## Running the tests
 
@@ -24,8 +32,8 @@ clojure -M:test
 
 ## Working at a REPL
 
-In VS Code with Calva, jack in (`Ctrl+Alt+C Ctrl+Alt+J`, project type
-**deps.edn**, no aliases) and evaluate forms with `Alt+Enter`.
+In VS Code with Calva, jack in (`Ctrl+Alt+C Ctrl+Alt+J`, project type **deps.edn**, no aliases)
+and evaluate forms with `Alt+Enter`.
 
 From a terminal:
 
@@ -33,13 +41,15 @@ From a terminal:
 $ clojure -M -r
 user=> (require 'adventure.core :reload)
 user=> (in-ns 'adventure.core)
-adventure.core=> (go init-state :south)
+adventure.core=> (respond init-state [:interact])
 ```
 
 ## Layout
 
 ```
 deps.edn                         dependencies; :run and :test aliases
-src/adventure/core.clj           your game
+src/adventure/core.clj           the game
 test/adventure/core_test.clj     tests
+DEMO.md                          demo guide
+DESIGN.md                        full design
 ```
